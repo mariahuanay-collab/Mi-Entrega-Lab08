@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+    <meta charset="UTF-8">
+    <title>Investigación de Propiedades CSS</title>
+    <link rel="stylesheet" href="css/estilo_ejercicio22.css">
+</head>
+<body>
+    <h1>Ejercicio 22: Investigación de Propiedades de Borde, Margen y Texto</h1>
+    <hr>
+
+    <section>
+        <h2>Resultados de la Investigación</h2>
+        <ul>
+            <li><strong>border-top / border-bottom:</strong> Establecen el estilo, grosor y color de los bordes superior e inferior de forma independiente [1, 2].</li>
+            <li><strong>margin / padding:</strong> El <em>margin</em> crea espacio fuera del borde, mientras que el <em>padding</em> crea espacio entre el contenido y el borde [3, 4].</li>
+            <li><strong>vertical-align:</strong> Se usa para alinear elementos en línea (como imágenes o texto) respecto a su línea base o al centro [2].</li>
+            <li><strong>text-indent:</strong> Define la sangría o espacio inicial de la primera línea de un párrafo [2].</li>
+            <li><strong>text-stroke:</strong> Propiedad avanzada que permite añadir un contorno o borde exterior a los caracteres del texto [2].</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <div class="caja-bordes">Ejemplo de bordes superior e inferior independientes.</div>
+
+    <div class="caja-espacios">Caja con margen externo y relleno interno.</div>
+
+    <p class="sangria">
+        Este párrafo tiene una sangría inicial aplicada con <strong>text-indent</strong>. 
+        Como puedes ver, la primera línea comienza más a la derecha que el resto del bloque.
+    </p>
+
+    <p class="contorno">TEXTO CON CONTORNO AZUL</p>
+
+    <p class="alineacion-v">
+        Imagen alineada: <img src="img/tigrebebe.ico"> usando vertical-align: middle.
+    </p>
+
+</body>
+</html>
